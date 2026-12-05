@@ -30,7 +30,7 @@ const ceremonyData = {
     },
     {
       id: "cot-gala",
-      time: "19 décembre — À confirmer",
+      time: "19 décembre — 17h",
       title: "Grande Réception",
       venue: "Françoise's Garden — Thé Venue",
       location: "89XX+78C, Boulevard de la Marina, Cotonou, Benin",
